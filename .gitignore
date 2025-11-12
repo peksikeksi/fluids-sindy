@@ -1,0 +1,26 @@
+# Bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+
+# Jupyter/runtime artifacts
+.ipynb_checkpoints/
+.jupyter/
+
+# IDE metadata
+.idea/
+.vscode/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+
